@@ -1,0 +1,366 @@
+/* Gênesis House: componentes */
+.chips-wrap{display:grid;gap:.9rem;margin:1.5rem 0 2rem}
+.chips-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+.chips-label{font-weight:600;font-size:.85rem;color:var(--ink2);min-width:84px}
+.chip{padding:.5rem 1.1rem;border-radius:999px;border:1.5px solid var(--line);background:var(--card);font:500 .88rem var(--sans);color:var(--ink);cursor:pointer;transition:all .2s}
+.chip:hover{border-color:var(--gold);color:var(--gold)}
+.chip[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#fff}
+.search{position:relative;max-width:420px}
+.search input{width:100%;padding:.8rem 1rem .8rem 2.8rem;border-radius:999px;border:1.5px solid var(--line);background:var(--card);font:inherit}
+.search input:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(184,134,11,.18)}
+.search .icon{position:absolute;left:1rem;top:50%;transform:translateY(-50%);color:var(--gold)}
+.results-info{color:var(--ink2);font-size:.9rem;margin-bottom:1rem}
+.empty{text-align:center;padding:3rem 1rem;color:var(--ink2)}
+
+/* Grelha e cards */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+
+.card {
+  background: var(--card);
+  border-radius: var(--r);
+  box-shadow: 0 4px 15px rgba(26,26,46,.05);
+  border: 1px solid var(--line);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(26,26,46,.12);
+  border-color: var(--gold);
+}
+
+.card-img {
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 4/5;
+  background: #EFE9DD;
+  position: relative;
+}
+
+.card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .6s ease;
+}
+
+.card:hover .card-img img {
+  transform: scale(1.06);
+}
+
+.card-body {
+  padding: 1.2rem 1.2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+  flex: 1;
+  text-align: center; /* Centra o texto do cartão */
+}
+
+.card-cat {
+  font-size: .75rem;
+  color: var(--gold);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  margin: 0;
+}
+
+.card-body h3 {
+  margin: 0;
+  font-family: var(--sans); /* Força a fonte Poppins/Segoe nos cartões */
+  font-weight: 600;
+}
+
+.card-body h3 a:hover {
+  color: var(--gold);
+}
+
+.price {
+  font-weight: 600;
+  color: var(--ink);
+  font-size: 1.1rem;
+  margin: 0.2rem 0 1rem;
+}
+
+.card-body .btn {
+  margin-top: auto;
+  width: 100%; /* Botão ocupa toda a largura */
+}
+
+/* Carrossel */
+.carousel{position:relative}
+.track{display:flex;gap:1.4rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:.5rem .2rem 1.5rem}
+.track::-webkit-scrollbar{display:none}
+.track .card{flex:0 0 calc((100% - 4.2rem)/4);scroll-snap-align:start}
+.car-btn{position:absolute;top:42%;z-index:2;width:46px;height:46px;border-radius:50%;border:0;background:var(--card);color:var(--ink);box-shadow:var(--shadow);cursor:pointer;display:grid;place-items:center;transition:background .2s,color .2s}
+.car-btn:hover{background:var(--gold);color:#fff}
+.car-prev{left:-14px}.car-next{right:-14px}
+
+/* Categorias (home) */
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem}
+.cat-card{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:3/4;box-shadow:var(--shadow);display:block;background:#EFE9DD}
+.cat-card img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.cat-card:hover img{transform:scale(1.05)}
+.cat-card span{position:absolute;left:0;right:0;bottom:0;padding:2.5rem 1.2rem 1.1rem;background:linear-gradient(transparent,rgba(26,26,46,.78));color:#fff;font-family: var(--sans); font-weight: 600; font-size: 1.3rem;}
+
+/* Detalhe do produto */
+.crumb{padding:1.5rem 0 0;font-size:.9rem;color:var(--ink2)}
+.crumb a:hover{color:var(--gold)}
+.detail{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;padding:1.5rem 0}
+.gallery-main{border-radius:16px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:1/1;background:#EFE9DD}
+.gallery-main img{width:100%;height:100%;object-fit:cover}
+.gallery-thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:.8rem}
+.thumb{padding:0;border:2px solid transparent;border-radius:12px;overflow:hidden;cursor:pointer;aspect-ratio:1/1;background:#EFE9DD;transition:border-color .2s,transform .2s}
+.thumb:hover{border-color:var(--gold);transform:translateY(-3px)}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.detail-info .price{font-size:1.6rem;font-family:var(--serif);color:var(--gold)}
+.opt{border:0;padding:0;margin:1.4rem 0}
+.opt legend{font-weight:600;font-size:.9rem;margin-bottom:.6rem;padding:0}
+.opt legend span{font-weight:400;color:var(--ink2)}
+.swatches,.sizes{display:flex;flex-wrap:wrap;gap:.6rem}
+.swatch{width:38px;height:38px;border-radius:50%;border:2px solid var(--line);cursor:pointer;padding:0;box-shadow:inset 0 0 0 3px #fff;transition:transform .2s}
+.swatch:hover{transform:scale(1.1)}
+.swatch[aria-checked="true"]{border-color:var(--gold);outline:2px solid var(--gold);outline-offset:2px}
+.size{min-width:48px;padding:.5rem .9rem;border-radius:12px;border:1.5px solid var(--line);background:var(--card);font:500 .9rem var(--sans);cursor:pointer;transition:all .2s}
+.size:hover{border-color:var(--gold)}
+.size[aria-checked="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.detail-info .btn{margin-top:.6rem}
+
+/* Botões flutuantes */
+.fab-wrap{position:fixed;right:20px;bottom:20px;z-index:60;display:flex;flex-direction:column;align-items:center;gap:.8rem}
+.fab{width:56px;height:56px;border-radius:50%;border:0;display:grid;place-items:center;color:#fff;cursor:pointer;box-shadow:0 8px 22px rgba(26,26,46,.25);position:relative}
+.fab .icon{width:28px;height:28px}
+.fab-wa{background:var(--wa);animation:pulse 2.2s infinite}
+.fab-wa::after{content:"Falar connosco";position:absolute;right:68px;top:50%;transform:translateY(-50%);background:var(--ink);color:#fff;font:500 .8rem var(--sans);padding:.4rem .8rem;border-radius:8px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s}
+.fab-wa:hover::after,.fab-wa:focus-visible::after{opacity:1}
+.fab-top{width:46px;height:46px;background:var(--ink);opacity:0;visibility:hidden;transform:translateY(10px);transition:all .3s}
+.fab-top.show{opacity:1;visibility:visible;transform:none}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+@media(max-width:1000px){.track .card{flex-basis:calc((100% - 2.8rem)/3)}.cat-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:860px){.detail{grid-template-columns:1fr}.track .card{flex-basis:calc((100% - 1.4rem)/2)}.car-prev{left:-6px}.car-next{right:-6px}}
+@media(max-width:520px){.track .card{flex-basis:82%}.chips-label{width:100%}}
+/* Carrossel do Hero */
+#hero-carousel-wrap {
+  position: relative;
+  border-radius: var(--r);
+  overflow: hidden;
+  aspect-ratio: 4/5;
+  box-shadow: var(--shadow);
+}
+#hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* FAQ Grid */
+/* FAQ Acordeão (Profissional) */
+.faq-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.faq-item {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  box-shadow: 0 4px 15px rgba(26,26,46,.03);
+  overflow: hidden;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.faq-item[open] {
+  border-color: var(--gold);
+  box-shadow: 0 8px 25px rgba(197, 160, 89, 0.15);
+}
+
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.3rem 1.5rem;
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: var(--ink);
+  cursor: pointer;
+  list-style: none; /* Remove a setinha padrão do navegador */
+}
+
+/* Remove a setinha padrão no Safari/Chrome */
+.faq-question::-webkit-details-marker {
+  display: none;
+}
+
+.faq-icon {
+  font-size: 1.5rem;
+  color: var(--gold);
+  font-weight: 300;
+  transition: transform 0.3s ease;
+  line-height: 1;
+}
+
+/* Gira o ícone quando estiver aberto */
+.faq-item[open] .faq-icon {
+  transform: rotate(45deg); /* Transforma o + num x */
+}
+
+.faq-answer {
+  padding: 0 1.5rem 1.5rem 1.5rem;
+  color: var(--ink2);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  border-top: 1px solid transparent;
+}
+
+.faq-answer p {
+  margin: 0;
+}
+
+/* Pilares (Sobre) */
+.pilares-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  text-align: center;
+}
+
+.pilar-card {
+  padding: 2.5rem 1.5rem;
+  background: var(--bg);
+  border-radius: var(--r);
+  border: 1px solid var(--line);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.pilar-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow);
+}
+
+.pilar-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--gold);
+  color: #fff; /* Ícone branco para contrastar com o dourado */
+  margin-bottom: 1.2rem;
+}
+
+.pilar-icon svg {
+  width: 28px;
+  height: 28px;
+  stroke-width: 1.5;
+}
+
+.pilar-card h3 {
+  font-family: var(--sans);
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 0.5rem;
+}
+
+.pilar-card p {
+  font-size: 0.9rem;
+  color: var(--ink2);
+  margin: 0;
+  line-height: 1.5;
+}
+
+@media (max-width: 860px) {
+  .pilares-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Provas Sociais */
+./* Provas Sociais (Lista Vertical com descrição) */
+.provas-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.prova-card {
+  margin: 0;
+  background: var(--bg);
+  border-radius: var(--r);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.prova-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 34px rgba(26,26,46,.12);
+}
+
+.prova-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* Garante que a imagem não é cortada */
+  background: #f5f5f5; /* Fundo neutro para prints */
+  padding: 1rem;
+  display: block;
+}
+
+.prova-card figcaption {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.8rem;
+}
+
+.estrelas {
+  color: var(--gold);
+  font-size: 1.2rem;
+  letter-spacing: 0.1em;
+}
+
+.prova-card p {
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  color: var(--ink);
+  margin: 0;
+  line-height: 1.4;
+}
+
+.prova-autor {
+  font-size: 0.85rem;
+  color: var(--ink2);
+  font-weight: 500;
+}
+
+/* No telemóvel, imagem em cima e texto em baixo */
+@media (max-width: 760px) {
+  .prova-card {
+    grid-template-columns: 1fr;
+  }
+  .prova-card img {
+    max-height: 420px;
+  }
+  .prova-card figcaption {
+    padding: 1.5rem;
+  }
+  .prova-card p {
+    font-size: 1.1rem;
+  }
+}

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lótus Boutique | Elegância Pura</title>
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+<meta name="description" content="Boutique em Luanda com roupa feminina e masculina. Peças escolhidas para quem veste com intenção. Encomende pelo WhatsApp.">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lótus Boutique | Elegância Pura">
+<meta property="og:description" content="Peças escolhidas para quem veste com intenção. Roupa feminina e masculina em Luanda.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=80">
+<meta property="og:url" content="https://lotusboutique.ao/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/componentes.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main>
+
+  <!-- 1. HERO (Slide com moldura dourada) -->
+  <section class="hero" aria-labelledby="hero-titulo">
+    <div class="container hero-grid">
+      <div class="hero-texto">
+        <h1 id="hero-titulo">Peças escolhidas para quem veste com intenção</h1>
+        <p class="lead">Inspirada na pureza e no renascimento da flor de lótus, a nossa boutique reúne peças que resgatam a sua confiança e elevam a sua presença.</p>
+        <div class="hero-actions">
+          <a class="btn btn-wa" href="https://wa.me/244936261329" target="_blank" rel="noopener">
+            <span data-icon="whatsapp"></span> Falar no WhatsApp
+          </a>
+          <a class="btn btn-outline" href="produtos.html">Ver Coleção</a>
+        </div>
+      </div>
+      
+      <div class="hero-media">
+        <div class="hero-slide" id="hero-slide"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider" aria-hidden="true"><span></span></div>
+
+  <!-- 2. DESTAQUES -->
+  <section class="section" aria-labelledby="dest-titulo">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 id="dest-titulo">Os nossos destaques</h2>
+          <p>Uma seleção especial das peças mais procuradas.</p>
+        </div>
+        <a class="btn btn-outline btn-sm" href="produtos.html">Ver tudo</a>
+      </div>
+      <div class="carousel">
+        <button class="car-btn car-prev" id="car-prev" aria-label="Destaques anteriores">
+          <span data-icon="left"></span>
+        </button>
+        <div class="track" id="carrossel-track" tabindex="0" aria-label="Carrossel de produtos em destaque"></div>
+        <button class="car-btn car-next" id="car-next" aria-label="Próximos destaques">
+          <span data-icon="right"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider" aria-hidden="true"><span></span></div>
+
+  <!-- 3. CATEGORIAS -->
+  <section class="section" aria-labelledby="cat-titulo">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 id="cat-titulo">Explora por categoria</h2>
+        </div>
+      </div>
+      <div class="cat-grid" id="categorias-grid"></div>
+    </div>
+  </section>
+
+  <div class="section-divider" aria-hidden="true"><span></span></div>
+
+  <!-- 4. CTA WHATSAPP -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-final" style="background: var(--bg); border: 1px solid var(--gold); box-shadow: var(--shadow);">
+        <h2 style="color: var(--ink);">Gostou de algo?</h2>
+        <p style="color: var(--ink2);">Envie-nos uma mensagem no WhatsApp e confirmamos a disponibilidade, os tamanhos e a entrega.</p>
+        <a class="btn btn-wa" href="https://wa.me/244936261329?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20uma%20encomenda%20na%20L%C3%B3tus%20Boutique." target="_blank" rel="noopener">
+          <span data-icon="whatsapp"></span> Encomendar agora
+        </a>
+      </div>
+    </div>
+  </section>
+
+    <!-- 5. PROVAS SOCIAIS -->
+  <section class="section" aria-labelledby="provas-titulo" style="background: var(--card); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);">
+    <div class="container" style="max-width: 760px;">
+      <div class="section-head" style="text-align: center; justify-content: center;">
+        <div>
+          <p class="card-cat" style="font-size: 0.9rem; letter-spacing: 0.1em;">Quem já veste Lótus</p>
+          <h2 id="provas-titulo">O que dizem as nossas clientes</h2>
+          <p style="margin-inline: auto;">A confiança de quem já floresceu com a Lótus.</p>
+        </div>
+      </div>
+      
+      <div class="provas-lista">
+
+        <!-- Prova 1 -->
+        <figure class="prova-card">
+          <img src="assets/images/provas/prova-1.png" alt="Cliente elogiando as peças" data-nome="Prova Social" loading="lazy">
+          <figcaption>
+            <div class="estrelas" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p>"As peças serviram perfeitamente e ficaram muito bem!"</p>
+            <span class="prova-autor">— Cliente Lótus</span>
+          </figcaption>
+        </figure>
+
+        <!-- Prova 2 -->
+        <figure class="prova-card">
+          <img src="assets/images/provas/prova-2.png" alt="Cliente agradecendo o carinho" data-nome="Prova Social" loading="lazy">
+          <figcaption>
+            <div class="estrelas" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p>"Obrigada pelo carinho e pelos brincos de brinde."</p>
+            <span class="prova-autor">— Cliente Lótus</span>
+          </figcaption>
+        </figure>
+
+        <!-- Prova 3 -->
+        <figure class="prova-card">
+          <img src="assets/images/provas/prova-3.png" alt="Cliente satisfeita com o atendimento" data-nome="Prova Social" loading="lazy">
+          <figcaption>
+            <div class="estrelas" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p>"Amei! Atendimento impecável e peças maravilhosas."</p>
+            <span class="prova-autor">— Cliente Lótus</span>
+          </figcaption>
+        </figure>
+
+        <!-- Prova 4 -->
+        <figure class="prova-card">
+          <img src="assets/images/provas/prova-4.png" alt="Cliente elogiando a qualidade" data-nome="Prova Social" loading="lazy">
+          <figcaption>
+            <div class="estrelas" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p>"Peças muito bem cuidadas e limpas."</p>
+            <span class="prova-autor">— Cliente Lótus</span>
+          </figcaption>
+        </figure>
+
+        <!-- Prova 5 -->
+        <figure class="prova-card">
+          <img src="assets/images/provas/prova-5.png" alt="Cliente agradecendo a atenção" data-nome="Prova Social" loading="lazy">
+          <figcaption>
+            <div class="estrelas" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p>"Gosto da vossa preocupação com os clientes!"</p>
+            <span class="prova-autor">— Cliente Lótus</span>
+          </figcaption>
+        </figure>
+
+        <!-- Prova 6 -->
+        <figure class="prova-card">
+          <img src="assets/images/provas/prova-6.png" alt="Cliente recomendando" data-nome="Prova Social" loading="lazy">
+          <figcaption>
+            <div class="estrelas" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p>"Os blazers serviram perfeitamente e ficaram muito bem."</p>
+            <span class="prova-autor">— Cliente Lótus</span>
+          </figcaption>
+        </figure>
+
+        <!-- Prova 7 -->
+        <figure class="prova-card">
+          <img src="assets/images/provas/prova-7.png" alt="Comentário sobre o vestido verde" data-nome="Prova Social" loading="lazy">
+          <figcaption>
+            <div class="estrelas" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p>"Esse verde está lindo demais!"</p>
+            <span class="prova-autor">— Cliente Lótus</span>
+          </figcaption>
+        </figure>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. A HISTÓRIA -->
+  <section class="section" aria-labelledby="sobre-titulo">
+    <div class="container split">
+      <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=800&q=80" alt="Peças de roupa penduradas numa arara" data-nome="Lótus Boutique" loading="lazy">
+      <div>
+        <h2 id="sobre-titulo">A nossa história</h2>
+        <p>O nome <strong>Lótus</strong> foi inspirado na flor que simboliza pureza, renascimento e iluminação. Representa a capacidade de superar dificuldades e florescer mesmo em meio às adversidades.</p>
+        <p>A nossa motivação nasceu do desejo de contribuir para a vida de pessoas que precisam de recuperar a sua integridade e se apresentarem à sociedade com elegância, especialmente os profissionais.</p>
+        <a class="btn btn-gold" href="sobre.html">Ler mais sobre nós</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+<div id="site-footer"></div>
+
+<!-- Scripts (Atenção à ordem!) -->
+<script src="js/config.js"></script>
+<script src="data/produtos.js"></script>
+<script src="js/main.js"></script>
+<script src="js/produtos.js"></script>
+</body>
+</html>

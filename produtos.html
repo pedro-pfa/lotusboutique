@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Produtos | Lótus Boutique</title>
+<link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+<meta name="description" content="Explore a coleção da Lótus Boutique: roupa, acessórios, perfumes e calçado. Filtre por categoria e género e encomende pelo WhatsApp.">
+<!-- Open Graph (WhatsApp e Redes Sociais) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lótus Boutique | Elegância Pura">
+<meta property="og:description" content="Peças escolhidas para quem veste com intenção. Roupa feminina e masculina em Luanda.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=80">
+<meta property="og:url" content="https://lotusboutique.ao/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/componentes.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main>
+
+<section class="container page-title" style="text-align: center;">
+  <h1>A Nossa Coleção</h1>
+  <p style="margin-inline: auto;">Pesquise pelo nome ou filtre por categoria e género. Quando encontrar o que procura, encomende diretamente pelo WhatsApp.</p>
+</section>
+
+<section class="container" aria-label="Catálogo">
+  <!-- Barra de Filtros -->
+  <div class="chips-wrap">
+    <div class="search">
+      <span data-icon="search"></span>
+      <label class="sr-only" for="busca">Pesquisar produto pelo nome</label>
+      <input id="busca" type="search" placeholder="Pesquisar pelo nome..." autocomplete="off">
+    </div>
+    
+    <div class="chips-row" role="group" aria-label="Filtrar por categoria">
+      <span class="chips-label">Categoria</span>
+      <div class="chips-row" id="chips-cat"></div>
+    </div>
+    
+    <div class="chips-row" role="group" aria-label="Filtrar por género">
+      <span class="chips-label">Género</span>
+      <div class="chips-row" id="chips-gen"></div>
+    </div>
+  </div>
+
+  <!-- Contagem de resultados -->
+  <p class="results-info" id="contagem" aria-live="polite"></p>
+  
+  <!-- Grelha de Produtos -->
+  <div class="grid" id="grelha-produtos"></div>
+</section>
+
+</main>
+<div id="site-footer"></div>
+
+<!-- Scripts -->
+<script src="js/config.js"></script>
+<script src="data/produtos.js"></script>
+<script src="js/main.js"></script>
+<script src="js/produtos.js"></script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contacto | Lótus Boutique</title>
+<link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+<meta name="description" content="Fale com a Lótus Boutique: formulário, WhatsApp, morada em Calumbo e horário de atendimento. Tire as suas dúvidas frequentes.">
+<!-- Open Graph (WhatsApp e Redes Sociais) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lótus Boutique | Elegância Pura">
+<meta property="og:description" content="Peças escolhidas para quem veste com intenção. Roupa feminina e masculina em Luanda.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=80">
+<meta property="og:url" content="https://lotusboutique.ao/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/componentes.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main>
+
+<!-- 1. TÍTULO DA PÁGINA -->
+<section class="container page-title" style="text-align: center;">
+  <h1>Fale Connosco</h1>
+  <p style="margin-inline: auto;">Tem dúvidas sobre um produto ou quer fazer uma encomenda? Estamos aqui para ajudar.</p>
+</section>
+
+<!-- 2. GRELHA DE CONTACTO (Formulário + Info) -->
+<section class="container" style="padding-bottom: 4rem;">
+  <div class="contact-grid">
+    
+    <!-- Lado Esquerdo: Informações -->
+    <div>
+          <ul class="info-list" id="lista-contactos">
+        <!-- O JavaScript vai preencher esta lista automaticamente -->
+      </ul>
+      
+      <a class="btn btn-wa" id="btn-wa-contacto" href="#" target="_blank" rel="noopener" style="margin-bottom: 1.5rem; width: 100%;">
+        <span data-icon="whatsapp"></span> Falar no WhatsApp
+      </a>
+      
+      <!-- Mapa -->
+      <div class="map">
+        <iframe title="Mapa de Calumbo, Luanda" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Zango+3,+Calumbo,+Luanda,+Angola&output=embed"></iframe>
+      </div>
+    </div>
+
+    <!-- Lado Direito: Formulário -->
+    <form class="form" id="form-contacto" novalidate>
+      <div class="field">
+        <label for="nome">Nome</label>
+        <input id="nome" name="nome" type="text" autocomplete="name" required placeholder="O seu nome completo">
+        <div class="err" data-err="nome" role="alert"></div>
+      </div>
+      
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required placeholder="O seu melhor email">
+        <div class="err" data-err="email" role="alert"></div>
+      </div>
+      
+      <div class="field">
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" rows="5" required placeholder="Em que podemos ajudar? (Ex: Quero encomendar um vestido...)"></textarea>
+        <div class="err" data-err="mensagem" role="alert"></div>
+      </div>
+      
+      <button class="btn btn-wa" type="submit">
+        <span data-icon="whatsapp"></span> Enviar mensagem
+      </button>
+      <p id="form-ok" aria-live="polite" style="margin:0; color:var(--gold); font-weight:500; font-size:0.9rem;"></p>
+    </form>
+  </div>
+</section>
+
+
+<!-- 3. SECÇÃO DE FAQ (Acordeão Profissional) -->
+<section class="section" style="background: var(--bg); border-top: 1px solid var(--line);">
+  <div class="container" style="max-width: 800px;">
+    <div class="section-head" style="text-align: center; justify-content: center; margin-bottom: 3rem;">
+      <div>
+        <h2>Perguntas Frequentes</h2>
+        <p>As dúvidas mais comuns dos nossos clientes.</p>
+      </div>
+    </div>
+    
+    <div class="faq-container">
+      
+      <!-- Pergunta 1 -->
+      <details class="faq-item">
+        <summary class="faq-question">
+          1. Como funcionam os preços e pagamentos?
+          <span class="faq-icon">+</span>
+        </summary>
+        <div class="faq-answer">
+          <p>Todos os preços estão em Kwanza (Kz) e podem ser confirmados pelo WhatsApp. O pagamento é feito via transferência bancária ou Multicaixa Express. Antes do envio deverá contactar-nos pelo WhatsApp.</p>
+        </div>
+      </details>
+
+      <!-- Pergunta 2 -->
+      <details class="faq-item">
+        <summary class="faq-question">
+          2. Como sei qual é o tamanho certo?
+          <span class="faq-icon">+</span>
+        </summary>
+        <div class="faq-answer">
+          <p>Na página de cada produto, encontra os tamanhos disponíveis (P, M, G ou números). Se estiver na dúvida, envie as suas medidas pelo WhatsApp que ajudamos a escolher a melhor opção para o seu corpo.</p>
+        </div>
+      </details>
+
+      <!-- Pergunta 3 -->
+      <details class="faq-item">
+        <summary class="faq-question">
+          3. Onde ficam localizados?
+          <span class="faq-icon">+</span>
+        </summary>
+        <div class="faq-answer">
+          <p>Estamos localizados no Icolo e Bengo, Calumbo, Zango 3, Primeira paragem.</p>
+        </div>
+      </details>
+
+      <!-- Pergunta 4 -->
+      <details class="faq-item">
+        <summary class="faq-question">
+          4. Qual é a origem das roupas?
+          <span class="faq-icon">+</span>
+        </summary>
+        <div class="faq-answer">
+          <p>Trabalhamos com fornecedores selecionados para garantir qualidade, durabilidade e elegância em cada peça. Todas as roupas são verificadas cuidadosamente antes de serem enviadas.</p>
+        </div>
+      </details>
+
+      <!-- Pergunta 5 -->
+      <details class="faq-item">
+        <summary class="faq-question">
+          5. Fazem entregas?
+          <span class="faq-icon">+</span>
+        </summary>
+        <div class="faq-answer">
+          <p>Sim! Fazemos entregas em Luanda (com taxa a combinar dependendo da zona) e enviamos para outras províncias através de transportadora. Fale connosco para saber o valor exato para o seu endereço.</p>
+        </div>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+
+
+</main>
+<div id="site-footer"></div>
+
+<!-- Scripts (Atenção à ordem!) -->
+<script src="js/config.js"></script>
+<script src="data/produtos.js"></script>
+<script src="js/main.js"></script>
+<script src="js/produtos.js"></script>
+</body>
+</html>

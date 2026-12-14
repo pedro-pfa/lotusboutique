@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Produto | Lótus Boutique</title>
+<link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+<meta name="description" content="Detalhes do produto da Lótus Boutique.">
+<!-- Open Graph (WhatsApp e Redes Sociais) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lótus Boutique | Elegância Pura">
+<meta property="og:description" content="Peças escolhidas para quem veste com intenção. Roupa feminina e masculina em Luanda.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=80">
+<meta property="og:url" content="https://lotusboutique.ao/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/componentes.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main>
+
+<div class="container" style="min-height: 60vh; padding-top: 2rem;">
+  <p class="crumb"><a href="produtos.html">Produtos</a> / Detalhe</p>
+  
+  <!-- ESTA É A CAIXA ONDE O JS VAI INJETAR O PRODUTO -->
+  <article id="detalhe" class="detail" aria-live="polite"></article>
+</div>
+
+</main>
+<div id="site-footer"></div>
+
+<!-- A ORDEM DOS SCRIPTS É CRÍTICA -->
+<script src="js/config.js"></script>
+<script src="data/produtos.js"></script> <!-- Lê os dados -->
+<script src="js/main.js"></script>       <!-- Cria o header/footer -->
+<script src="js/produtos.js"></script>   <!-- Desenha o detalhe -->
+</body>
+</html>
