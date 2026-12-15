@@ -364,3 +364,94 @@
     font-size: 1.1rem;
   }
 }
+
+/* Selos (badges) de condição e stock */
+.badge-condicao,
+.badge-stock {
+  position: absolute;
+  top: 10px;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  z-index: 2;
+}
+
+.badge-condicao {
+  left: 10px;
+}
+
+.badge-stock {
+  right: 10px;
+}
+
+.badge-novo {
+  background: var(--magenta); /* #E91E63 - rosa do logo */
+  color: #fff;
+}
+
+.badge-fardo {
+  background: var(--ink); /* Azul escuro */
+  color: #fff;
+}
+
+.badge-esgotado {
+  background: #c62828;
+  color: #fff;
+}
+
+.badge-ultimas {
+  background: var(--gold);
+  color: #fff;
+}
+
+/* Esconder o selo "últimas unidades" quando já há o de esgotado */
+.card-img .badge-esgotado ~ .badge-ultimas {
+  display: none;
+}
+
+/* Botões de ação no cartão (Encomendar + Vídeo) */
+.card-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: auto;
+}
+
+.card-actions .btn {
+  flex: 1;
+  margin-top: 0;
+}
+
+.card-video-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  text-decoration: none;
+  flex-shrink: 0;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.card-video-btn:hover {
+  transform: scale(1.08);
+  opacity: 0.9;
+}
+
+.card-video-btn .icon {
+  width: 20px;
+  height: 20px;
+  color: #fff;
+}
+
+.card-video-insta {
+  background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+}
+
+.card-video-fb {
+  background: #1877F2;
+}

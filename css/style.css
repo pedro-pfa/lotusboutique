@@ -143,9 +143,6 @@ p { margin: 0 0 1em; color: var(--ink2); }
 .site-footer a:hover { color: var(--gold-l); }
 .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 2.5rem; }
 .footer-links { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }
-.socials { display: flex; gap: .8rem; }
-.socials a { display: grid; place-items: center; width: 42px; height: 42px; border: 1px solid rgba(255,255,255,.3); border-radius: 50%; transition: background .2s, color .2s; }
-.socials a:hover { background: var(--gold-l); color: var(--ink); }
 .copy { border-top: 1px solid rgba(255,255,255,.15); margin-top: 2.5rem; padding-top: 1.2rem; font-size: .85rem; text-align: center; }
 
 /* Responsividade (Mobile) */
@@ -232,4 +229,44 @@ p { margin: 0 0 1em; color: var(--ink2); }
   height: 8px;
   border: 1.5px solid var(--gold);
   background: var(--bg);
+}
+
+/* Ícones sociais com cores oficiais */
+.socials {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.socials a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: none;
+  color: #fff;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.socials a:hover {
+  transform: translateY(-3px) scale(1.05);
+  opacity: 0.9;
+}
+
+.socials .social-instagram {
+  background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+}
+
+.socials .social-facebook {
+  background: #1877F2;
+}
+
+.socials .social-whatsapp {
+  background: #25D366;
+}
+
+.socials .icon {
+  width: 22px;
+  height: 22px;
+  color: #fff;
 }
