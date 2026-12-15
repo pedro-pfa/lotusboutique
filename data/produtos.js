@@ -9,6 +9,8 @@ window.DADOS_PRODUTOS = {
       "preco": 7000,
       "descricao": "Vestido midi em tom laranja vibrante, com decote em V e botões forrados. Corte fluido e elegante para ocasiões especiais.",
       "ativo": true,
+      "condicao": "Novo",
+      "video": "https://www.instagram.com/p/XXXXX/",
       "imagens": ["assets/images/produtos/feminina/vestido-laranja.jpeg"],
       "variantes": [
         { "id": 101, "cor": "Laranja", "corHex": "#E65C00", "tamanho": "P", "stock": 2, "sku": "VLE-LR-P" },
@@ -23,6 +25,7 @@ window.DADOS_PRODUTOS = {
       "categoria": "Conjuntos",
       "genero": "Feminina",
       "preco": 55000,
+      "condicao": "Fardo",
       "descricao": "Conjunto de duas peças com listras verticais a preto e branco. Blusa com laço nos ombros e calça de perna larga.",
       "ativo": true,
       "imagens": ["assets/images/produtos/feminina/conjunto-listrado-pb.jpeg"],
@@ -37,6 +40,7 @@ window.DADOS_PRODUTOS = {
       "slug": "conjunto-bolinhas-classico",
       "categoria": "Conjuntos",
       "genero": "Feminina",
+      "video": "https://www.facebook.com/reel/2254574181842043/?app=fbl",
       "preco": 52000,
       "descricao": "Conjunto branco com bolinhas pretas, composto por camisa de manga 3/4 e calça de corte direito. Um clássico intemporal.",
       "ativo": true,
@@ -212,7 +216,7 @@ window.DADOS_PRODUTOS = {
       "id": 16,
       "nome": "Macacão Floral",
       "slug": "macacao-floral",
-      "categoria": "Conjuntos",
+      "categoria": "Macacões",
       "genero": "Feminina",
       "preco": 59000,
       "descricao": "Macacão com estampa floral em tons de azul e branco. Leve e sofisticado para o verão.",
@@ -226,7 +230,7 @@ window.DADOS_PRODUTOS = {
       "id": 17,
       "nome": "Macacão Cinza",
       "slug": "macacao-cinza",
-      "categoria": "Conjuntos",
+      "categoria": "Macacões",
       "genero": "Feminina",
       "preco": 56000,
       "descricao": "Macacão cinza sem mangas, de pernas largas e cintura marcada. Moderno e confortável.",
@@ -266,12 +270,12 @@ window.DADOS_PRODUTOS = {
     },
     {
       "id": 21,
-      "nome": "Casaco Verde Longo",
+      "nome": "Blazer Verde Longo",
       "slug": "casaco-verde-longo",
-      "categoria": "Casacos",
+      "categoria": "Blazers",
       "genero": "Feminina",
       "preco": 78000,
-      "descricao": "Casaco longo em verde escuro, com forro interior. Peça de inverno elegante e quente.",
+      "descricao": "Blazer longo em verde escuro, com forro interior. Peça de inverno elegante e quente.",
       "ativo": true,
       "imagens": ["assets/images/produtos/feminina/casaco-verde.jpeg"],
       "variantes": [
@@ -346,6 +350,43 @@ window.DADOS_PRODUTOS = {
       "imagens": ["assets/images/produtos/feminina/blazer-cinza.jpeg"],
       "variantes": [
         { "id": 2601, "cor": "Cinzento", "corHex": "#808080", "tamanho": "M", "stock": 2, "sku": "BCZ-CZ-M" }
+      ]
+    }
+ //
+
+    // Masculino
+
+        ,
+    {
+      "id": 27,
+      "nome": "Casaco Social Masculino",
+      "slug": "camisa-social-masculina",
+      "categoria": "Casacos",
+      "genero": "Masculina",
+      "preco": 32000,
+
+      "descricao": "Casaco social de algodão com corte ajustado e acabamento impecável. Ideal para o ambiente profissional.",
+      "ativo": true,
+      "imagens": ["assets/images/produtos/masculino/casaco-azul escuro.jpeg"],
+      "variantes": [
+        { "id": 2701, "cor": "Branco", "corHex": "#FFFFFF", "tamanho": "M", "stock": 4, "sku": "CSM-BR-M" },
+        { "id": 2702, "cor": "Azul Claro", "corHex": "#87CEEB", "tamanho": "G", "stock": 3, "sku": "CSM-AZ-G" }
+      ]
+    },
+    {
+      "id": 28,
+      "nome": "Casaco Social Masculino",
+      "slug": "calca-social-masculina",
+      "categoria": "Casacos",
+      "genero": "Masculina",
+      "video": "https://www.instagram.com/lotus.boutique.ao/reel/DgpdP1YtH65/",
+      "preco": 38000,
+      "descricao": "Casaco social de corte reto com leve elastano para maior conforto. Elegante para o trabalho e eventos.",
+      "ativo": true,
+      "imagens": ["assets/images/produtos/masculino/casaco-castanho.jpeg"],
+      "variantes": [
+        { "id": 2801, "cor": "Preto", "corHex": "#1A1A1A", "tamanho": "40", "stock": 3, "sku": "CSO-PT-40" },
+        { "id": 2802, "cor": "Azul Marinho", "corHex": "#000080", "tamanho": "42", "stock": 2, "sku": "CSO-AZ-42" }
       ]
     }
   ]
