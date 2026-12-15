@@ -19,36 +19,58 @@ document.addEventListener("DOMContentLoaded", () => {
     return `Olá! Tenho interesse no produto: ${p.nome} (${preco(p.preco)}).\nOpções: ${cores} | ${tamanhos}\nAinda está disponível?`;
   };
 
-  function cardHTML(p) {
+    function cardHTML(p) {
     const url = `produto-detalhe.html?id=${p.id}`;
     
-    // Calcular o stock total do produto
     const stockTotal = p.variantes.reduce((acc, v) => acc + v.stock, 0);
     
-    // Lógica da Etiqueta (Badge)
-    let badgeHTML = "";
+    // Selo de condição
+    let badgeCondicao = "";
+    if (p.condicao === "Novo") {
+      badgeCondicao = `<span class="badge-condicao badge-novo">Novo</span>`;
+    } else if (p.condicao === "Fardo") {
+      badgeCondicao = `<span class="badge-condicao badge-fardo">Fardo</span>`;
+    }
+    
+    // Selo de stock
+    let badgeStock = "";
     if (stockTotal === 0) {
-      badgeHTML = `<span style="position:absolute; top:10px; right:10px; background:#c62828; color:#fff; font-size:0.7rem; font-weight:600; padding:4px 8px; border-radius:4px; text-transform:uppercase; letter-spacing:0.5px;">Esgotado</span>`;
+      badgeStock = `<span class="badge-stock badge-esgotado">Esgotado</span>`;
     } else if (stockTotal <= 3) {
-      badgeHTML = `<span style="position:absolute; top:10px; right:10px; background:var(--gold); color:#fff; font-size:0.7rem; font-weight:600; padding:4px 8px; border-radius:4px; text-transform:uppercase; letter-spacing:0.5px;">Últimas Unidades</span>`;
+      badgeStock = `<span class="badge-stock badge-ultimas">Últimas Unidades</span>`;
+    }
+    
+    // Ícone de vídeo (Instagram ou Facebook) no cartão
+    let videoIcon = "";
+    if (p.video) {
+      const isInsta = p.video.includes("instagram.com");
+      const isFb = p.video.includes("facebook.com");
+      if (isInsta) {
+        videoIcon = `<a class="card-video-btn card-video-insta" href="${p.video}" target="_blank" rel="noopener" aria-label="Ver vídeo no Instagram" title="Ver no Instagram">${ICON.instagram}</a>`;
+      } else if (isFb) {
+        videoIcon = `<a class="card-video-btn card-video-fb" href="${p.video}" target="_blank" rel="noopener" aria-label="Ver vídeo no Facebook" title="Ver no Facebook">${ICON.facebook}</a>`;
+      }
     }
 
     return `<article class="card">
       <a class="card-img" href="${url}" aria-label="Ver detalhes de ${p.nome}">
-        ${badgeHTML}
+        ${badgeCondicao}
+        ${badgeStock}
         <img src="${p.imagens[0]}" alt="${p.nome}" data-nome="${p.nome}" loading="lazy">
       </a>
       <div class="card-body">
         <p class="card-cat">${p.categoria}, ${p.genero}</p>
         <h3><a href="${url}">${p.nome}</a></h3>
         <p class="price">${preco(p.preco)}</p>
-        <a class="btn btn-wa btn-sm" href="${waLink(msgBase(p))}" target="_blank" rel="noopener" aria-label="Encomendar ${p.nome} pelo WhatsApp">
-          ${ICON.whatsapp} Encomendar
-        </a>
+        <div class="card-actions">
+          <a class="btn btn-wa btn-sm" href="${waLink(msgBase(p))}" target="_blank" rel="noopener" aria-label="Encomendar ${p.nome} pelo WhatsApp">
+            ${ICON.whatsapp} Encomendar
+          </a>
+          ${videoIcon}
+        </div>
       </div>
     </article>`;
   }
-
   // 2. Lógica do Slide da Home (Hero) — Imagens reais aleatórias
   const heroSlide = document.getElementById("hero-slide");
   if (heroSlide) {
@@ -102,6 +124,7 @@ document.addEventListener("DOMContentLoaded", () => {
   if (grid) {
     const CATS = ["Todos", ...new Set(PRODUTOS.filter(p => p.ativo).map(p => p.categoria))]; 
     const GENS = ["Todas", ...new Set(PRODUTOS.filter(p => p.ativo).map(p => p.genero))];
+    const CONDS = ["Todos", "Novo", "Fardo"];
     
     const params = new URLSearchParams(location.search);
     const inicial = params.get("cat");
@@ -110,10 +133,10 @@ document.addEventListener("DOMContentLoaded", () => {
     const estado = { 
       cat: CATS.includes(inicial) ? inicial : "Todos", 
       gen: "Todas", 
+      cond: "Todos",
       q: sem(queryInicial) 
     };
     
-    // Preencher a barra de pesquisa com o termo vindo do Header (se existir)
     if (queryInicial && $("#busca")) {
       $("#busca").value = queryInicial;
     }
@@ -131,6 +154,7 @@ document.addEventListener("DOMContentLoaded", () => {
     
     chips($("#chips-cat"), CATS, "cat");
     chips($("#chips-gen"), GENS, "gen");
+    chips($("#chips-cond"), CONDS, "cond");
     $("#busca").addEventListener("input", (e) => { estado.q = sem(e.target.value.trim()); render(); });
 
     function render() {
@@ -138,6 +162,7 @@ document.addEventListener("DOMContentLoaded", () => {
         p.ativo && 
         (estado.cat === "Todos" || p.categoria === estado.cat) && 
         (estado.gen === "Todas" || p.genero === estado.gen) && 
+        (estado.cond === "Todos" || p.condicao === estado.cond) &&
         sem(p.nome).includes(estado.q)
       );
       $("#contagem").textContent = `${lista.length} ${lista.length === 1 ? "produto encontrado" : "produtos encontrados"}`;
@@ -192,6 +217,8 @@ document.addEventListener("DOMContentLoaded", () => {
           </fieldset>
           
           <p id="stock-info" style="margin: 0.5rem 0 1rem; font-size: 0.95rem;"></p>
+          
+          ${p.video ? `<a href="${p.video}" target="_blank" rel="noopener" class="btn btn-outline" style="margin-right: 0.6rem; margin-bottom: 0.8rem;">Ver como fica</a>` : ""}
           
           <a id="btn-enc" class="btn btn-wa" target="_blank" rel="noopener" aria-label="Encomendar ${p.nome} pelo WhatsApp">
             ${ICON.whatsapp} Encomendar pelo WhatsApp
