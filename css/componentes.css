@@ -48,7 +48,9 @@
 .card-img img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain; /* MUDADO: mostra a imagem toda, sem cortar */
+  background: #fff; /* fundo branco para não ficar buraco */
+  padding: 0.5rem; /* pequeno respiro para a peça não colar às bordas */
   transition: transform .6s ease;
 }
 
@@ -117,11 +119,30 @@
 .crumb a:hover{color:var(--gold)}
 .detail{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;padding:1.5rem 0}
 .gallery-main{border-radius:16px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:1/1;background:#EFE9DD}
-.gallery-main img{width:100%;height:100%;object-fit:cover}
+
+
+.gallery-main img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* MUDADO: mostra a imagem toda */
+  background: #fff;
+  padding: 1rem;
+}
+
+
 .gallery-thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:.8rem}
 .thumb{padding:0;border:2px solid transparent;border-radius:12px;overflow:hidden;cursor:pointer;aspect-ratio:1/1;background:#EFE9DD;transition:border-color .2s,transform .2s}
 .thumb:hover{border-color:var(--gold);transform:translateY(-3px)}
-.thumb img{width:100%;height:100%;object-fit:cover}
+ 
+.thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #fff;
+  padding: 0.2rem;
+}
+
+
 .detail-info .price{font-size:1.6rem;font-family:var(--serif);color:var(--gold)}
 .opt{border:0;padding:0;margin:1.4rem 0}
 .opt legend{font-weight:600;font-size:.9rem;margin-bottom:.6rem;padding:0}
