@@ -1,4 +1,4 @@
-/* Gênesis House: componentes */
+/* Lótus Boutique: componentes */
 .chips-wrap{display:grid;gap:.9rem;margin:1.5rem 0 2rem}
 .chips-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
 .chips-label{font-weight:600;font-size:.85rem;color:var(--ink2);min-width:84px}
@@ -48,9 +48,9 @@
 .card-img img {
   width: 100%;
   height: 100%;
-  object-fit: contain; /* MUDADO: mostra a imagem toda, sem cortar */
-  background: #fff; /* fundo branco para não ficar buraco */
-  padding: 0.5rem; /* pequeno respiro para a peça não colar às bordas */
+  object-fit: contain;
+  background: #fff;
+  padding: 0.5rem;
   transition: transform .6s ease;
 }
 
@@ -64,7 +64,7 @@
   flex-direction: column;
   gap: .4rem;
   flex: 1;
-  text-align: center; /* Centra o texto do cartão */
+  text-align: center;
 }
 
 .card-cat {
@@ -78,7 +78,7 @@
 
 .card-body h3 {
   margin: 0;
-  font-family: var(--sans); /* Força a fonte Poppins/Segoe nos cartões */
+  font-family: var(--sans);
   font-weight: 600;
 }
 
@@ -95,7 +95,7 @@
 
 .card-body .btn {
   margin-top: auto;
-  width: 100%; /* Botão ocupa toda a largura */
+  width: 100%;
 }
 
 /* Carrossel */
@@ -120,20 +120,18 @@
 .detail{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;padding:1.5rem 0}
 .gallery-main{border-radius:16px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:1/1;background:#EFE9DD}
 
-
 .gallery-main img {
   width: 100%;
   height: 100%;
-  object-fit: contain; /* MUDADO: mostra a imagem toda */
+  object-fit: contain;
   background: #fff;
   padding: 1rem;
 }
 
-
 .gallery-thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:.8rem}
 .thumb{padding:0;border:2px solid transparent;border-radius:12px;overflow:hidden;cursor:pointer;aspect-ratio:1/1;background:#EFE9DD;transition:border-color .2s,transform .2s}
 .thumb:hover{border-color:var(--gold);transform:translateY(-3px)}
- 
+
 .thumb img {
   width: 100%;
   height: 100%;
@@ -141,7 +139,6 @@
   background: #fff;
   padding: 0.2rem;
 }
-
 
 .detail-info .price{font-size:1.6rem;font-family:var(--serif);color:var(--gold)}
 .opt{border:0;padding:0;margin:1.4rem 0}
@@ -170,6 +167,7 @@
 @media(max-width:1000px){.track .card{flex-basis:calc((100% - 2.8rem)/3)}.cat-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:860px){.detail{grid-template-columns:1fr}.track .card{flex-basis:calc((100% - 1.4rem)/2)}.car-prev{left:-6px}.car-next{right:-6px}}
 @media(max-width:520px){.track .card{flex-basis:82%}.chips-label{width:100%}}
+
 /* Carrossel do Hero */
 #hero-carousel-wrap {
   position: relative;
@@ -183,7 +181,7 @@
   height: 100%;
   object-fit: cover;
 }
-/* FAQ Grid */
+
 /* FAQ Acordeão (Profissional) */
 .faq-container {
   display: flex;
@@ -215,10 +213,9 @@
   font-size: 1.05rem;
   color: var(--ink);
   cursor: pointer;
-  list-style: none; /* Remove a setinha padrão do navegador */
+  list-style: none;
 }
 
-/* Remove a setinha padrão no Safari/Chrome */
 .faq-question::-webkit-details-marker {
   display: none;
 }
@@ -231,9 +228,8 @@
   line-height: 1;
 }
 
-/* Gira o ícone quando estiver aberto */
 .faq-item[open] .faq-icon {
-  transform: rotate(45deg); /* Transforma o + num x */
+  transform: rotate(45deg);
 }
 
 .faq-answer {
@@ -276,7 +272,7 @@
   height: 60px;
   border-radius: 50%;
   background: var(--gold);
-  color: #fff; /* Ícone branco para contrastar com o dourado */
+  color: #fff;
   margin-bottom: 1.2rem;
 }
 
@@ -307,8 +303,7 @@
   }
 }
 
-/* Provas Sociais */
-./* Provas Sociais (Lista Vertical com descrição) */
+/* Provas Sociais (Lista Vertical com descrição) */
 .provas-lista {
   display: flex;
   flex-direction: column;
@@ -336,8 +331,8 @@
 .prova-card img {
   width: 100%;
   height: 100%;
-  object-fit: contain; /* Garante que a imagem não é cortada */
-  background: #f5f5f5; /* Fundo neutro para prints */
+  object-fit: contain;
+  background: #f5f5f5;
   padding: 1rem;
   display: block;
 }
@@ -370,7 +365,6 @@
   font-weight: 500;
 }
 
-/* No telemóvel, imagem em cima e texto em baixo */
 @media (max-width: 760px) {
   .prova-card {
     grid-template-columns: 1fr;
@@ -409,12 +403,12 @@
 }
 
 .badge-novo {
-  background: var(--magenta); /* #E91E63 - rosa do logo */
+  background: var(--magenta);
   color: #fff;
 }
 
 .badge-fardo {
-  background: var(--magenta); /* Azul escuro */
+  background: var(--ink);
   color: #fff;
 }
 
@@ -428,7 +422,6 @@
   color: #fff;
 }
 
-/* Esconder o selo "últimas unidades" quando já há o de esgotado */
 .card-img .badge-esgotado ~ .badge-ultimas {
   display: none;
 }
@@ -475,4 +468,28 @@
 
 .card-video-fb {
   background: #1877F2;
+}
+
+/* Ajustes do botão flutuante no mobile */
+@media (max-width: 860px) {
+  .fab-wrap {
+    right: 14px;
+    bottom: 14px;
+    gap: 0.6rem;
+  }
+  .fab {
+    width: 48px;
+    height: 48px;
+  }
+  .fab .icon {
+    width: 22px;
+    height: 22px;
+  }
+  .fab-top {
+    width: 40px;
+    height: 40px;
+  }
+  .fab-wa::after {
+    display: none;
+  }
 }
