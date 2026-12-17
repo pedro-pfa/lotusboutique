@@ -393,7 +393,7 @@
 }
 
 .badge-fardo {
-  background: var(--ink); /* Azul escuro */
+  background: var(--magenta); /* Azul escuro */
   color: #fff;
 }
 
