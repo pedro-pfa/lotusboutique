@@ -78,7 +78,9 @@ tiktok: SF('<path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.
           <div class="socials">
             <a href="${C.instagram}" target="_blank" rel="noopener" aria-label="Instagram da ${NOME}" class="social-instagram">${ICON.instagram}</a>
             <a href="${C.facebook}" target="_blank" rel="noopener" aria-label="Facebook da ${NOME}" class="social-facebook">${ICON.facebook}</a>
-            <a href="${waLink("Olá! Gostaria de falar com a Lótus Boutique.")}" target="_blank" rel="noopener" aria-label="WhatsApp da ${NOME}" class="social-whatsapp">${ICON.whatsapp}</a>
+           <a href="${C.tiktok}" target="_blank" rel="noopener" aria-label="TikTok da ${NOME}" class="social-tiktok">${ICON.tiktok}</a>
+
+
           </div>
         </div>
         <div>
