@@ -4,7 +4,7 @@ window.CONFIG = {
   whatsapp: "244935026167",
   telefone: "+244 935 026 167",
   facebook: "https://www.facebook.com/lotusboutiqueao/",
-tiktok: "https://www.tiktok.com/@lotusboutique.ao", // (ajusta o link real)
+tiktok: "https://www.tiktok.com/@lotus.boutique.ao", // (ajusta o link real)
   email: "lotusboutique@gmail.com",
   instagram: "https://www.instagram.com/lotus.boutique.ao/",
   morada: "Icolo e Bengo, Calumbo, Zango 3, Primeira paragem",
