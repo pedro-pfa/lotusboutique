@@ -72,7 +72,7 @@ tiktok: SF('<path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.
       <div class="footer-grid">
         <div>
           <h3>${NOME}</h3>
-          <p>${C.slogan}. Peças escolhidas com cuidado para renovar o teu estilo e elevar a tua confiança.</p>
+          <p>${C.slogan}! Não nos contentamos em seguir tendências buscamos impactar, transformar e elevar vidas.</p>
           
           <p style="font-weight:600; margin: 1.5rem 0 0.7rem; color: #fff;">Siga-nos:</p>
           <div class="socials">
