@@ -19,7 +19,7 @@ document.addEventListener("DOMContentLoaded", () => {
     return `Olá! Tenho interesse no produto: ${p.nome} (${preco(p.preco)}).\nOpções: ${cores} | ${tamanhos}\nAinda está disponível?`;
   };
 
-    function cardHTML(p) {
+  function cardHTML(p) {
     const url = `produto-detalhe.html?id=${p.id}`;
     
     // Selo de condição (Novo / Fardo)
@@ -28,6 +28,18 @@ document.addEventListener("DOMContentLoaded", () => {
       badgeCondicao = `<span class="badge-condicao badge-novo">Novo</span>`;
     } else if (p.condicao === "Fardo") {
       badgeCondicao = `<span class="badge-condicao badge-fardo">Fardo</span>`;
+    }
+    
+    // Ícone de vídeo (Instagram ou Facebook) no cartão
+    let videoIcon = "";
+    if (p.video) {
+      const isInsta = p.video.includes("instagram.com");
+      const isFb = p.video.includes("facebook.com");
+      if (isInsta) {
+        videoIcon = `<a class="card-video-btn card-video-insta" href="${p.video}" target="_blank" rel="noopener" aria-label="Ver vídeo no Instagram" title="Ver no Instagram">${ICON.instagram}</a>`;
+      } else if (isFb) {
+        videoIcon = `<a class="card-video-btn card-video-fb" href="${p.video}" target="_blank" rel="noopener" aria-label="Ver vídeo no Facebook" title="Ver no Facebook">${ICON.facebook}</a>`;
+      }
     }
 
     return `<article class="card">
@@ -43,17 +55,12 @@ document.addEventListener("DOMContentLoaded", () => {
           <a class="btn btn-wa btn-sm" href="${waLink(msgBase(p))}" target="_blank" rel="noopener" aria-label="Encomendar ${p.nome} pelo WhatsApp">
             ${ICON.whatsapp} Encomendar
           </a>
-          ${p.video ? (
-            p.video.includes("instagram.com") 
-              ? `<a class="card-video-btn card-video-insta" href="${p.video}" target="_blank" rel="noopener" aria-label="Ver vídeo no Instagram" title="Ver no Instagram">${ICON.instagram}</a>`
-              : p.video.includes("facebook.com")
-                ? `<a class="card-video-btn card-video-fb" href="${p.video}" target="_blank" rel="noopener" aria-label="Ver vídeo no Facebook" title="Ver no Facebook">${ICON.facebook}</a>`
-                : ""
-          ) : ""}
+          ${videoIcon}
         </div>
       </div>
     </article>`;
   }
+
   // 2. Lógica do Slide da Home (Hero) — Imagens reais aleatórias
   const heroSlide = document.getElementById("hero-slide");
   if (heroSlide) {
@@ -199,8 +206,6 @@ document.addEventListener("DOMContentLoaded", () => {
             </div>
           </fieldset>
           
-          <p id="stock-info" style="margin: 0.5rem 0 1rem; font-size: 0.95rem;"></p>
-          
           ${p.video ? `<a href="${p.video}" target="_blank" rel="noopener" class="btn btn-outline" style="margin-right: 0.6rem; margin-bottom: 0.8rem;">Ver como fica</a>` : ""}
           
           <a id="btn-enc" class="btn btn-wa" target="_blank" rel="noopener" aria-label="Encomendar ${p.nome} pelo WhatsApp">
@@ -224,32 +229,10 @@ document.addEventListener("DOMContentLoaded", () => {
         det.querySelectorAll(".swatch").forEach((b) => b.setAttribute("aria-checked", b.dataset.v === sel.cor));
         det.querySelectorAll(".size").forEach((b) => b.setAttribute("aria-checked", b.dataset.v === sel.tam));
         
-        const varianteAtual = p.variantes.find(v => v.cor === sel.cor && v.tamanho === sel.tam);
-        const stockDisponivel = varianteAtual ? varianteAtual.stock : 0;
-        
-        const stockEl = document.getElementById("stock-info");
-        if (stockEl) {
-          if (stockDisponivel === 0) {
-            stockEl.innerHTML = `<span style="color: #c62828; font-weight: 600;">🔴 Esgotado nesta opção</span>`;
-          } else if (stockDisponivel <= 2) {
-            stockEl.innerHTML = `<span style="color: #d32f2f; font-weight: 600;">🔴 Stock: ${stockDisponivel} ${stockDisponivel === 1 ? 'unidade' : 'unidades'} — Últimas!</span>`;
-          } else if (stockDisponivel <= 4) {
-            stockEl.innerHTML = `<span style="color: #ef6c00; font-weight: 600;">🟠 Stock: ${stockDisponivel} unidades — Stock baixo</span>`;
-          } else {
-            stockEl.innerHTML = `<span style="color: #2e7d32; font-weight: 600;">🟢 Stock: ${stockDisponivel} unidades disponíveis</span>`;
-          }
-        }
-        
         const btnEnc = $("#btn-enc");
-        if (stockDisponivel > 0) {
-          btnEnc.href = waLink(`Olá! Tenho interesse no produto: ${p.nome} (${preco(p.preco)}). Cor: ${sel.cor}. Tamanho: ${sel.tam}. Ainda está disponível?`);
-          btnEnc.style.opacity = "1";
-          btnEnc.innerHTML = `${ICON.whatsapp} Encomendar pelo WhatsApp`;
-        } else {
-          btnEnc.removeAttribute("href");
-          btnEnc.style.opacity = "0.5";
-          btnEnc.innerHTML = `Esgotado nesta opção`;
-        }
+        btnEnc.href = waLink(`Olá! Tenho interesse no produto: ${p.nome} (${preco(p.preco)}). Cor: ${sel.cor}. Tamanho: ${sel.tam}. Ainda está disponível?`);
+        btnEnc.style.opacity = "1";
+        btnEnc.innerHTML = `${ICON.whatsapp} Encomendar pelo WhatsApp`;
       };
       
       thumbs.addEventListener("click", (e) => { 
