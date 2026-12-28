@@ -22,40 +22,17 @@ document.addEventListener("DOMContentLoaded", () => {
     function cardHTML(p) {
     const url = `produto-detalhe.html?id=${p.id}`;
     
-    const stockTotal = p.variantes.reduce((acc, v) => acc + v.stock, 0);
-    
-    // Selo de condição
+    // Selo de condição (Novo / Fardo)
     let badgeCondicao = "";
     if (p.condicao === "Novo") {
       badgeCondicao = `<span class="badge-condicao badge-novo">Novo</span>`;
     } else if (p.condicao === "Fardo") {
       badgeCondicao = `<span class="badge-condicao badge-fardo">Fardo</span>`;
     }
-    
-    // Selo de stock
-    let badgeStock = "";
-    if (stockTotal === 0) {
-      badgeStock = `<span class="badge-stock badge-esgotado">Esgotado</span>`;
-    } else if (stockTotal <= 3) {
-      badgeStock = `<span class="badge-stock badge-ultimas">Últimas Unidades</span>`;
-    }
-    
-    // Ícone de vídeo (Instagram ou Facebook) no cartão
-    let videoIcon = "";
-    if (p.video) {
-      const isInsta = p.video.includes("instagram.com");
-      const isFb = p.video.includes("facebook.com");
-      if (isInsta) {
-        videoIcon = `<a class="card-video-btn card-video-insta" href="${p.video}" target="_blank" rel="noopener" aria-label="Ver vídeo no Instagram" title="Ver no Instagram">${ICON.instagram}</a>`;
-      } else if (isFb) {
-        videoIcon = `<a class="card-video-btn card-video-fb" href="${p.video}" target="_blank" rel="noopener" aria-label="Ver vídeo no Facebook" title="Ver no Facebook">${ICON.facebook}</a>`;
-      }
-    }
 
     return `<article class="card">
       <a class="card-img" href="${url}" aria-label="Ver detalhes de ${p.nome}">
         ${badgeCondicao}
-        ${badgeStock}
         <img src="${p.imagens[0]}" alt="${p.nome}" data-nome="${p.nome}" loading="lazy">
       </a>
       <div class="card-body">
@@ -66,7 +43,13 @@ document.addEventListener("DOMContentLoaded", () => {
           <a class="btn btn-wa btn-sm" href="${waLink(msgBase(p))}" target="_blank" rel="noopener" aria-label="Encomendar ${p.nome} pelo WhatsApp">
             ${ICON.whatsapp} Encomendar
           </a>
-          ${videoIcon}
+          ${p.video ? (
+            p.video.includes("instagram.com") 
+              ? `<a class="card-video-btn card-video-insta" href="${p.video}" target="_blank" rel="noopener" aria-label="Ver vídeo no Instagram" title="Ver no Instagram">${ICON.instagram}</a>`
+              : p.video.includes("facebook.com")
+                ? `<a class="card-video-btn card-video-fb" href="${p.video}" target="_blank" rel="noopener" aria-label="Ver vídeo no Facebook" title="Ver no Facebook">${ICON.facebook}</a>`
+                : ""
+          ) : ""}
         </div>
       </div>
     </article>`;
