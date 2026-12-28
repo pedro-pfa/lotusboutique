@@ -410,66 +410,34 @@ window.DADOS_PRODUTOS = {
     },
     {
       "id": 27,
-      "nome": "Camisa Social Masculina",
-      "slug": "camisa-social-masculina",
-      "categoria": "Camisas",
+      "nome": "Terno Social Masculina",
+      "slug": "terno-social-masculina",
+      "categoria": "Ternos",
       "genero": "Masculina",
       "condicao": "Novo",
       "preco": 32000,
-      "descricao": "Camisa social de algodão com corte ajustado e acabamento impecável. Ideal para o ambiente profissional.",
+      "descricao": "Terno social azul escuro de algodão com corte ajustado e acabamento impecável. Ideal para o ambiente profissional.",
       "ativo": true,
-      "imagens": ["https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?auto=format&fit=crop&w=800&q=80"],
+      "imagens": ["assets/images/produtos/masculino/casaco-azul escuro.jpeg"],
       "variantes": [
         { "id": 2701, "cor": "Branco", "corHex": "#FFFFFF", "tamanho": "M", "stock": 4, "sku": "CSM-BR-M" },
         { "id": 2702, "cor": "Azul Claro", "corHex": "#87CEEB", "tamanho": "L", "stock": 3, "sku": "CSM-AZ-L" }
       ]
     },
     {
-      "id": 28,
-      "nome": "Calça Social Masculina",
-      "slug": "calca-social-masculina",
-      "categoria": "Calças Sociais",
-      "genero": "Masculina",
-      "condicao": "Novo",
-      "preco": 38000,
-      "descricao": "Calça social de corte reto com leve elastano para maior conforto. Elegante para o trabalho e eventos.",
-      "ativo": true,
-      "imagens": ["https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=800&q=80"],
-      "variantes": [
-        { "id": 2801, "cor": "Preto", "corHex": "#1A1A1A", "tamanho": "40", "stock": 3, "sku": "CSO-PT-40" },
-        { "id": 2802, "cor": "Azul Marinho", "corHex": "#000080", "tamanho": "42", "stock": 2, "sku": "CSO-AZ-42" }
-      ]
-    },
-    {
       "id": 29,
-      "nome": "Terno Completo",
+      "nome": "Terno Social Masculina",
       "slug": "terno-completo",
       "categoria": "Ternos",
       "genero": "Masculina",
       "condicao": "Novo",
       "preco": 125000,
-      "descricao": "Terno de duas peças (blazer e calça) em lã fria. Ideal para casamentos, cerimónias e eventos formais.",
+      "descricao": "Terno social Castanho com corte ajustado e acabamento impecável. Ideal para casamentos, cerimónias e eventos formais.",
       "ativo": true,
-      "imagens": ["https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=800&q=80"],
+      "imagens": ["assets/images/produtos/masculino/casaco-castanho.jpeg"],
       "variantes": [
         { "id": 2901, "cor": "Azul Marinho", "corHex": "#000080", "tamanho": "48", "stock": 2, "sku": "TRN-AZ-48" },
         { "id": 2902, "cor": "Preto", "corHex": "#1A1A1A", "tamanho": "50", "stock": 1, "sku": "TRN-PT-50" }
-      ]
-    },
-    {
-      "id": 30,
-      "nome": "Colete Social",
-      "slug": "colete-social",
-      "categoria": "Coletes",
-      "genero": "Masculina",
-      "condicao": "Novo",
-      "preco": 24000,
-      "descricao": "Colete social com ajuste no verso, perfeito para complementar um look formal.",
-      "ativo": true,
-      "imagens": ["https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80"],
-      "variantes": [
-        { "id": 3001, "cor": "Preto", "corHex": "#1A1A1A", "tamanho": "M", "stock": 2, "sku": "COL-PT-M" },
-        { "id": 3002, "cor": "Preto", "corHex": "#1A1A1A", "tamanho": "L", "stock": 2, "sku": "COL-PT-L" }
       ]
     }
   ]
