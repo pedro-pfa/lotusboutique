@@ -10,6 +10,7 @@ window.DADOS_PRODUTOS = {
       "preco": 48000,
       "descricao": "Vestido midi em tom laranja vibrante, com decote em V e botões forrados. Corte fluido e elegante para ocasiões especiais.",
       "ativo": true,
+      "video": "https://www.instagram.com/reel/DXysGfKAswx/?dmpr=MWIzdThqdXN4M2Jrbw%3D%3D",
       "imagens": ["assets/images/produtos/feminina/vestido-laranja.jpg"],
       "variantes": [
         { "id": 101, "cor": "Laranja", "corHex": "#E65C00", "tamanho": "S", "stock": 2, "sku": "VLE-LR-S" },
@@ -43,6 +44,7 @@ window.DADOS_PRODUTOS = {
       "preco": 52000,
       "descricao": "Conjunto branco com bolinhas pretas, composto por camisa de manga 3/4 e calça de corte direito. Um clássico intemporal.",
       "ativo": true,
+      "video": "https://www.instagram.com/reel/Dg2P4qeghGS/",
       "imagens": ["assets/images/produtos/feminina/conjunto-bolinhado.jpg"],
       "variantes": [
         { "id": 301, "cor": "Branco & Preto", "corHex": "#FFFFFF", "tamanho": "M", "stock": 2, "sku": "CBL-BP-M" },
@@ -75,6 +77,7 @@ window.DADOS_PRODUTOS = {
       "preco": 65000,
       "descricao": "Blazer em tom rosa vibrante com gola de aba e manga dobrada. Perfeito para dar cor a um look de trabalho.",
       "ativo": true,
+       "video": "https://www.instagram.com/reel/DXysGfKAswx/?dmpr=MWIzdThqdXN4M2Jrbw%3D%3D",
       "imagens": ["assets/images/produtos/feminina/blazer-rosa.jpg"],
       "variantes": [
         { "id": 501, "cor": "Rosa", "corHex": "#E91E63", "tamanho": "S", "stock": 1, "sku": "BRC-RS-S" },
@@ -91,6 +94,7 @@ window.DADOS_PRODUTOS = {
       "preco": 68000,
       "descricao": "Blazer de corte clássico em azul-marinho, com dois botões e bolsos frontais. Um essencial do guarda-roupa profissional.",
       "ativo": true,
+        "video": "https://www.instagram.com/reel/DXysGfKAswx/?dmpr=MWIzdThqdXN4M2Jrbw%3D%3D",
       "imagens": ["assets/images/produtos/feminina/blazer-azul-marinho.jpg"],
       "variantes": [
         { "id": 601, "cor": "Azul Marinho", "corHex": "#000080", "tamanho": "S", "stock": 2, "sku": "BAM-AZ-S" },
@@ -170,6 +174,7 @@ window.DADOS_PRODUTOS = {
       "preco": 52000,
       "descricao": "Vestido vermelho vibrante com saia rodada e alças finas. Perfeito para festas e eventos.",
       "ativo": true,
+      "video": "https://www.instagram.com/reel/DgNJYLDAr_o/",
       "imagens": ["assets/images/produtos/feminina/vestido-vermelho.jpg"],
       "variantes": [
         { "id": 1101, "cor": "Vermelho", "corHex": "#D32F2F", "tamanho": "S", "stock": 2, "sku": "VVR-VM-S" },
