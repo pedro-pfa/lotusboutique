@@ -380,50 +380,34 @@
   }
 }
 
-/* Selos (badges) de condição e stock */
-.badge-condicao,
-.badge-stock {
+/* Selos de condição (estilo medalha redonda dourada) */
+.badge-condicao {
   position: absolute;
-  top: 10px;
-  padding: 4px 10px;
-  border-radius: 4px;
-  font-size: 0.7rem;
+  top: 12px;
+  left: 12px;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-family: var(--sans);
   font-weight: 700;
+  font-size: 0.65rem;
   text-transform: uppercase;
   letter-spacing: 0.5px;
+  text-align: center;
+  line-height: 1.1;
   z-index: 2;
-}
-
-.badge-condicao {
-  left: 10px;
-}
-
-.badge-stock {
-  right: 10px;
-}
-
-.badge-novo {
-  background: var(--magenta);
-  color: #fff;
+  padding: 0.4rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  background: radial-gradient(circle at 30% 30%, #F5D76E 0%, #C5A059 60%, #8B6914 100%);
+  color: #1A1A2E;
+  border: 2px solid #8B6914;
+  text-shadow: 0 1px 0 rgba(255,255,255,0.4);
 }
 
 .badge-fardo {
-  background: var(--magenta);
-  color: #fff;
-}
-
-.badge-esgotado {
-  background: #c62828;
-  color: #fff;
-}
-
-.badge-ultimas {
-  background: var(--gold);
-  color: #fff;
-}
-
-.card-img .badge-esgotado ~ .badge-ultimas {
-  display: none;
+  font-size: 0.6rem;
 }
 
 /* Botões de ação no cartão (Encomendar + Vídeo) */
