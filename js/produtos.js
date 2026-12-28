@@ -61,7 +61,7 @@ document.addEventListener("DOMContentLoaded", () => {
     </article>`;
   }
 
-  // 2. Lógica do Slide da Home (Hero) — Imagens reais aleatórias
+  // 2. Slide da Home (Hero)
   const heroSlide = document.getElementById("hero-slide");
   if (heroSlide) {
     const todasImagens = PRODUTOS.filter(p => p.ativo && p.imagens && p.imagens.length).map(p => p.imagens[0]);
@@ -93,15 +93,13 @@ document.addEventListener("DOMContentLoaded", () => {
     $("#car-next").addEventListener("click", () => track.scrollBy({ left: passo(), behavior: "smooth" }));
   }
 
-  // 4. Home: grelha de categorias (Dinâmica)
+  // 4. Home: grelha de categorias
   const cats = $("#categorias-grid");
   if (cats) {
     const categoriasUnicas = [...new Set(PRODUTOS.filter(p => p.ativo).map(p => p.categoria))];
-    
     cats.innerHTML = categoriasUnicas.map((c) => {
       const p = PRODUTOS.find((x) => x.categoria === c && x.ativo);
       if (!p) return "";
-      
       return `<a class="cat-card" href="produtos.html?cat=${encodeURIComponent(c)}" aria-label="Ver ${c}">
         <img src="${p.imagens[0]}" alt="Categoria ${c}" data-nome="${c}" loading="lazy">
         <span>${c}</span>
@@ -109,7 +107,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }).join("");
   }
 
-  // 5. Catálogo com pesquisa e filtros (Página Produtos)
+  // 5. Catálogo com pesquisa e filtros
   const grid = $("#grelha-produtos");
   if (grid) {
     const CATS = ["Todos", ...new Set(PRODUTOS.filter(p => p.ativo).map(p => p.categoria))]; 
@@ -120,16 +118,9 @@ document.addEventListener("DOMContentLoaded", () => {
     const inicial = params.get("cat");
     const queryInicial = params.get("q") || "";
     
-    const estado = { 
-      cat: CATS.includes(inicial) ? inicial : "Todos", 
-      gen: "Todas", 
-      cond: "Todos",
-      q: sem(queryInicial) 
-    };
+    const estado = { cat: CATS.includes(inicial) ? inicial : "Todos", gen: "Todas", cond: "Todos", q: sem(queryInicial) };
     
-    if (queryInicial && $("#busca")) {
-      $("#busca").value = queryInicial;
-    }
+    if (queryInicial && $("#busca")) $("#busca").value = queryInicial;
 
     const chips = (el, lista, chave) => {
       if(!el) return;
