@@ -11,7 +11,7 @@ window.DADOS_PRODUTOS = {
       "descricao": "Vestido midi em tom laranja vibrante, com decote em V e botões forrados. Corte fluido e elegante para ocasiões especiais.",
       "ativo": true,
       "video": "https://www.instagram.com/reel/DXysGfKAswx/?dmpr=MWIzdThqdXN4M2Jrbw%3D%3D",
-      "imagens": ["assets/images/produtos/feminina/vestido-laranja.jpg"],
+      "imagens": ["assets/images/produtos/feminina/vestido-laranja.jpeg"],
       "variantes": [
         { "id": 101, "cor": "Laranja", "corHex": "#E65C00", "tamanho": "S", "stock": 2, "sku": "VLE-LR-S" },
         { "id": 102, "cor": "Laranja", "corHex": "#E65C00", "tamanho": "M", "stock": 2, "sku": "VLE-LR-M" },
@@ -28,7 +28,7 @@ window.DADOS_PRODUTOS = {
       "preco": 55000,
       "descricao": "Conjunto de duas peças com listras verticais a preto e branco. Blusa com laço nos ombros e calça de perna larga.",
       "ativo": true,
-      "imagens": ["assets/images/produtos/feminina/conjunto-listrado-pb.jpg"],
+      "imagens": ["assets/images/produtos/feminina/conjunto-listrado-pb.jpeg"],
       "variantes": [
         { "id": 201, "cor": "Preto & Branco", "corHex": "#1A1A1A", "tamanho": "S", "stock": 1, "sku": "CLP-PB-S" },
         { "id": 202, "cor": "Preto & Branco", "corHex": "#1A1A1A", "tamanho": "M", "stock": 2, "sku": "CLP-PB-M" }
@@ -45,7 +45,7 @@ window.DADOS_PRODUTOS = {
       "descricao": "Conjunto branco com bolinhas pretas, composto por camisa de manga 3/4 e calça de corte direito. Um clássico intemporal.",
       "ativo": true,
       "video": "https://www.instagram.com/reel/Dg2P4qeghGS/",
-      "imagens": ["assets/images/produtos/feminina/conjunto-bolinhado.jpg"],
+      "imagens": ["assets/images/produtos/feminina/conjunto-bolinhado.jpeg"],
       "variantes": [
         { "id": 301, "cor": "Branco & Preto", "corHex": "#FFFFFF", "tamanho": "M", "stock": 2, "sku": "CBL-BP-M" },
         { "id": 302, "cor": "Branco & Preto", "corHex": "#FFFFFF", "tamanho": "L", "stock": 1, "sku": "CBL-BP-L" }
@@ -61,7 +61,7 @@ window.DADOS_PRODUTOS = {
       "preco": 46000,
       "descricao": "Vestido midi rosa em corte envolvente, com decote cruzado e mangas largas. Feminino e confortável.",
       "ativo": true,
-      "imagens": ["assets/images/produtos/feminina/vestido-rosa.jpg"],
+      "imagens": ["assets/images/produtos/feminina/vestido-rosa.jpeg"],
       "variantes": [
         { "id": 401, "cor": "Rosa", "corHex": "#E8A9B5", "tamanho": "S", "stock": 2, "sku": "VRE-RS-S" },
         { "id": 402, "cor": "Rosa", "corHex": "#E8A9B5", "tamanho": "M", "stock": 2, "sku": "VRE-RS-M" }
@@ -78,7 +78,7 @@ window.DADOS_PRODUTOS = {
       "descricao": "Blazer em tom rosa vibrante com gola de aba e manga dobrada. Perfeito para dar cor a um look de trabalho.",
       "ativo": true,
        "video": "https://www.instagram.com/reel/DXysGfKAswx/?dmpr=MWIzdThqdXN4M2Jrbw%3D%3D",
-      "imagens": ["assets/images/produtos/feminina/blazer-rosa.jpg"],
+      "imagens": ["assets/images/produtos/feminina/blazer-rosa.jpeg"],
       "variantes": [
         { "id": 501, "cor": "Rosa", "corHex": "#E91E63", "tamanho": "S", "stock": 1, "sku": "BRC-RS-S" },
         { "id": 502, "cor": "Rosa", "corHex": "#E91E63", "tamanho": "M", "stock": 2, "sku": "BRC-RS-M" }
@@ -95,7 +95,7 @@ window.DADOS_PRODUTOS = {
       "descricao": "Blazer de corte clássico em azul-marinho, com dois botões e bolsos frontais. Um essencial do guarda-roupa profissional.",
       "ativo": true,
         "video": "https://www.instagram.com/reel/DXysGfKAswx/?dmpr=MWIzdThqdXN4M2Jrbw%3D%3D",
-      "imagens": ["assets/images/produtos/feminina/blazer-azul-marinho.jpg"],
+      "imagens": ["assets/images/produtos/feminina/blazer-azul-marinho.jpeg"],
       "variantes": [
         { "id": 601, "cor": "Azul Marinho", "corHex": "#000080", "tamanho": "S", "stock": 2, "sku": "BAM-AZ-S" },
         { "id": 602, "cor": "Azul Marinho", "corHex": "#000080", "tamanho": "M", "stock": 2, "sku": "BAM-AZ-M" },
@@ -112,7 +112,7 @@ window.DADOS_PRODUTOS = {
       "preco": 58000,
       "descricao": "Conjunto executivo com camisa azul-claro e calça de alfaiataria azul-marinho de cintura alta e pernas largas.",
       "ativo": true,
-      "imagens": ["assets/images/produtos/feminina/conjunto-azul-claro.jpg"],
+      "imagens": ["assets/images/produtos/feminina/conjunto-azul-claro.jpeg"],
       "variantes": [
         { "id": 701, "cor": "Azul Claro & Marinho", "corHex": "#87CEEB", "tamanho": "M", "stock": 2, "sku": "CAA-AM-M" }
       ]
@@ -127,7 +127,7 @@ window.DADOS_PRODUTOS = {
       "preco": 28000,
       "descricao": "Blusa em tom mostarda com manga curta e babado lateral em camadas. Leve e perfeita para o dia a dia.",
       "ativo": true,
-      "imagens": ["assets/images/produtos/feminina/blusa-amarela.jpg"],
+      "imagens": ["assets/images/produtos/feminina/blusa-amarela.jpeg"],
       "variantes": [
         { "id": 801, "cor": "Mostarda", "corHex": "#D4A017", "tamanho": "S", "stock": 3, "sku": "BMC-MT-S" },
         { "id": 802, "cor": "Mostarda", "corHex": "#D4A017", "tamanho": "M", "stock": 2, "sku": "BMC-MT-M" }
@@ -143,7 +143,7 @@ window.DADOS_PRODUTOS = {
       "preco": 60000,
       "descricao": "Conjunto elegante com blusa preta de ombros trabalhados e calça cinza de corte reto. Sofisticação para o escritório.",
       "ativo": true,
-      "imagens": ["assets/images/produtos/feminina/conjunto-preto-cinza.jpg"],
+      "imagens": ["assets/images/produtos/feminina/conjunto-preto-cinza.jpeg"],
       "variantes": [
         { "id": 901, "cor": "Preto & Cinza", "corHex": "#1A1A1A", "tamanho": "S", "stock": 2, "sku": "CPC-PC-S" },
         { "id": 902, "cor": "Preto & Cinza", "corHex": "#1A1A1A", "tamanho": "M", "stock": 2, "sku": "CPC-PC-M" }
@@ -159,7 +159,7 @@ window.DADOS_PRODUTOS = {
       "preco": 57000,
       "descricao": "Conjunto com blusa estampada em tons de verde, bege e terracota, e calça castanha de perna larga.",
       "ativo": true,
-      "imagens": ["assets/images/produtos/feminina/conjunto-estampado.jpg"],
+      "imagens": ["assets/images/produtos/feminina/conjunto-estampado.jpeg"],
       "variantes": [
         { "id": 1001, "cor": "Estampado", "corHex": "#8B5A2B", "tamanho": "M", "stock": 2, "sku": "CET-ES-M" }
       ]
@@ -175,7 +175,7 @@ window.DADOS_PRODUTOS = {
       "descricao": "Vestido vermelho vibrante com saia rodada e alças finas. Perfeito para festas e eventos.",
       "ativo": true,
       "video": "https://www.instagram.com/reel/DgNJYLDAr_o/",
-      "imagens": ["assets/images/produtos/feminina/vestido-vermelho.jpg"],
+      "imagens": ["assets/images/produtos/feminina/vestido-vermelho.jpeg"],
       "variantes": [
         { "id": 1101, "cor": "Vermelho", "corHex": "#D32F2F", "tamanho": "S", "stock": 2, "sku": "VVR-VM-S" },
         { "id": 1102, "cor": "Vermelho", "corHex": "#D32F2F", "tamanho": "M", "stock": 2, "sku": "VVR-VM-M" }
@@ -191,7 +191,7 @@ window.DADOS_PRODUTOS = {
       "preco": 64000,
       "descricao": "Blazer preto de corte clássico, com botão frontal e bolsos. Peça indispensável para qualquer guarda-roupa.",
       "ativo": true,
-      "imagens": ["assets/images/produtos/feminina/blazer-preto.jpg"],
+      "imagens": ["assets/images/produtos/feminina/blazer-preto.jpeg"],
       "variantes": [
         { "id": 1201, "cor": "Preto", "corHex": "#1A1A1A", "tamanho": "S", "stock": 2, "sku": "BPC-PT-S" },
         { "id": 1202, "cor": "Preto", "corHex": "#1A1A1A", "tamanho": "M", "stock": 2, "sku": "BPC-PT-M" }
@@ -207,7 +207,7 @@ window.DADOS_PRODUTOS = {
       "preco": 29000,
       "descricao": "Blusa verde com estampa delicada, manga curta e decote arredondado. Fresca e versátil.",
       "ativo": true,
-      "imagens": ["assets/images/produtos/feminina/blusa-verde.jpg"],
+      "imagens": ["assets/images/produtos/feminina/blusa-verde.jpeg"],
       "variantes": [
         { "id": 1301, "cor": "Verde", "corHex": "#2E8B57", "tamanho": "M", "stock": 2, "sku": "BVE-VD-M" }
       ]
@@ -222,7 +222,7 @@ window.DADOS_PRODUTOS = {
       "preco": 40000,
       "descricao": "Calça cinza de alfaiataria com corte reto e cintura alta. Elegante e confortável para o trabalho.",
       "ativo": true,
-      "imagens": ["assets/images/produtos/feminina/calca-cinza.jpg"],
+      "imagens": ["assets/images/produtos/feminina/calca-cinza.jpeg"],
       "variantes": [
         { "id": 1401, "cor": "Cinzento", "corHex": "#808080", "tamanho": "38", "stock": 2, "sku": "CCA-CZ-38" },
         { "id": 1402, "cor": "Cinzento", "corHex": "#808080", "tamanho": "40", "stock": 2, "sku": "CCA-CZ-40" }
@@ -238,7 +238,7 @@ window.DADOS_PRODUTOS = {
       "preco": 64000,
       "descricao": "Blazer preto de corte clássico, com botão frontal e bolsos. Peça indispensável para qualquer guarda-roupa.",
       "ativo": true,
-      "imagens": ["assets/images/produtos/feminina/blazer-preto-2.jpg"],
+      "imagens": ["assets/images/produtos/feminina/blazer-preto-2.jpeg"],
       "variantes": [
         { "id": 1501, "cor": "Preto", "corHex": "#1A1A1A", "tamanho": "M", "stock": 1, "sku": "BPC2-PT-M" }
       ]
@@ -253,7 +253,7 @@ window.DADOS_PRODUTOS = {
       "preco": 59000,
       "descricao": "Macacão com estampa floral em tons de azul e branco. Leve e sofisticado para o verão.",
       "ativo": true,
-      "imagens": ["assets/images/produtos/feminina/macacao-floral.jpg"],
+      "imagens": ["assets/images/produtos/feminina/macacao-floral.jpeg"],
       "variantes": [
         { "id": 1601, "cor": "Floral Azul", "corHex": "#6A8CAF", "tamanho": "M", "stock": 2, "sku": "MFL-AZ-M" }
       ]
@@ -268,7 +268,7 @@ window.DADOS_PRODUTOS = {
       "preco": 56000,
       "descricao": "Macacão cinza sem mangas, de pernas largas e cintura marcada. Moderno e confortável.",
       "ativo": true,
-      "imagens": ["assets/images/produtos/feminina/macacao-cinza.jpg"],
+      "imagens": ["assets/images/produtos/feminina/macacao-cinza.jpeg"],
       "variantes": [
         { "id": 1701, "cor": "Cinzento", "corHex": "#808080", "tamanho": "M", "stock": 2, "sku": "MCZ-CZ-M" }
       ]
@@ -283,7 +283,7 @@ window.DADOS_PRODUTOS = {
       "preco": 27000,
       "descricao": "Blusa branca com bolinhas pretas, manga curta e decote em V. Clássica e versátil.",
       "ativo": true,
-      "imagens": ["assets/images/produtos/feminina/blusa-branca.jpg"],
+      "imagens": ["assets/images/produtos/feminina/blusa-branca.jpeg"],
       "variantes": [
         { "id": 1801, "cor": "Branco & Preto", "corHex": "#FFFFFF", "tamanho": "M", "stock": 2, "sku": "BBS-BP-M" }
       ]
@@ -298,7 +298,7 @@ window.DADOS_PRODUTOS = {
       "preco": 30000,
       "descricao": "Blusa preta com detalhe de babado nos ombros, elegante e feminina.",
       "ativo": true,
-      "imagens": ["assets/images/produtos/feminina/blusa-preta.jpg"],
+      "imagens": ["assets/images/produtos/feminina/blusa-preta.jpeg"],
       "variantes": [
         { "id": 1901, "cor": "Preto", "corHex": "#1A1A1A", "tamanho": "M", "stock": 2, "sku": "BPR-PT-M" }
       ]
@@ -313,7 +313,7 @@ window.DADOS_PRODUTOS = {
       "preco": 26000,
       "descricao": "Blusa creme de alças finas, ideal para sobrepor ou usar sozinha em dias quentes.",
       "ativo": true,
-      "imagens": ["assets/images/produtos/feminina/blusa-creme.jpg"],
+      "imagens": ["assets/images/produtos/feminina/blusa-creme.jpeg"],
       "variantes": [
         { "id": 2001, "cor": "Creme", "corHex": "#F5F5DC", "tamanho": "M", "stock": 2, "sku": "BCR-CR-M" }
       ]
@@ -328,7 +328,7 @@ window.DADOS_PRODUTOS = {
       "preco": 78000,
       "descricao": "Casaco longo em verde escuro, com forro interior. Peça de inverno elegante e quente.",
       "ativo": true,
-      "imagens": ["assets/images/produtos/feminina/casaco-verde.jpg"],
+      "imagens": ["assets/images/produtos/feminina/casaco-verde.jpeg"],
       "variantes": [
         { "id": 2101, "cor": "Verde Escuro", "corHex": "#2F4F4F", "tamanho": "M", "stock": 1, "sku": "CVL-VD-M" }
       ]
@@ -343,7 +343,7 @@ window.DADOS_PRODUTOS = {
       "preco": 41000,
       "descricao": "Calça bege de alfaiataria com corte reto e cinto. Versátil e sofisticada.",
       "ativo": true,
-      "imagens": ["assets/images/produtos/feminina/calca-bege.jpg"],
+      "imagens": ["assets/images/produtos/feminina/calca-bege.jpeg"],
       "variantes": [
         { "id": 2201, "cor": "Bege", "corHex": "#D9C7A7", "tamanho": "40", "stock": 2, "sku": "CBA-BG-40" }
       ]
@@ -358,7 +358,7 @@ window.DADOS_PRODUTOS = {
       "preco": 66000,
       "descricao": "Blazer em tom rosa-claro, com corte clássico e forro suave. Ideal para um look de trabalho elegante.",
       "ativo": true,
-      "imagens": ["assets/images/produtos/feminina/blazer-rosa-claro.jpg"],
+      "imagens": ["assets/images/produtos/feminina/blazer-rosa-claro.jpeg"],
       "variantes": [
         { "id": 2301, "cor": "Rosa Claro", "corHex": "#F4C2C2", "tamanho": "M", "stock": 2, "sku": "BRC2-RS-M" }
       ]
@@ -373,7 +373,7 @@ window.DADOS_PRODUTOS = {
       "preco": 67000,
       "descricao": "Blazer preto com botões dourados e corte ajustado. Elegante e atemporal.",
       "ativo": true,
-      "imagens": ["assets/images/produtos/feminina/blazer-preto-3.jpg"],
+      "imagens": ["assets/images/produtos/feminina/blazer-preto-3.jpeg"],
       "variantes": [
         { "id": 2401, "cor": "Preto", "corHex": "#1A1A1A", "tamanho": "M", "stock": 2, "sku": "BPE-PT-M" }
       ]
@@ -388,7 +388,7 @@ window.DADOS_PRODUTOS = {
       "preco": 65000,
       "descricao": "Blazer preto de corte moderno, com gola de pico e dois botões. Peça chave para o escritório.",
       "ativo": true,
-      "imagens": ["assets/images/produtos/feminina/blazer-preto-4.jpg"],
+      "imagens": ["assets/images/produtos/feminina/blazer-preto-4.jpeg"],
       "variantes": [
         { "id": 2501, "cor": "Preto", "corHex": "#1A1A1A", "tamanho": "M", "stock": 1, "sku": "BPM-PT-M" }
       ]
@@ -403,7 +403,7 @@ window.DADOS_PRODUTOS = {
       "preco": 66000,
       "descricao": "Blazer cinza de corte clássico, com bolsos frontais. Versátil para combinar com várias peças.",
       "ativo": true,
-      "imagens": ["assets/images/produtos/feminina/blazer-cinza.jpg"],
+      "imagens": ["assets/images/produtos/feminina/blazer-cinza.jpeg"],
       "variantes": [
         { "id": 2601, "cor": "Cinzento", "corHex": "#808080", "tamanho": "M", "stock": 2, "sku": "BCZ-CZ-M" }
       ]
