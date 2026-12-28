@@ -420,8 +420,8 @@ window.DADOS_PRODUTOS = {
       "ativo": true,
       "imagens": ["assets/images/produtos/masculino/casaco-azul escuro.jpeg"],
       "variantes": [
-        { "id": 2701, "cor": "Branco", "corHex": "#FFFFFF", "tamanho": "M", "stock": 4, "sku": "CSM-BR-M" },
-        { "id": 2702, "cor": "Azul Claro", "corHex": "#87CEEB", "tamanho": "L", "stock": 3, "sku": "CSM-AZ-L" }
+        { "id": 2701, "cor": "Azul Escuro", "corHex": "#000080", "tamanho": "48", "stock": 2, "sku": "TSA-AZ-48" },
+        { "id": 2702, "cor": "Azul Escuro", "corHex": "#000080", "tamanho": "50", "stock": 2, "sku": "TSA-AZ-50" }
       ]
     },
     {
@@ -436,8 +436,8 @@ window.DADOS_PRODUTOS = {
       "ativo": true,
       "imagens": ["assets/images/produtos/masculino/casaco-castanho.jpeg"],
       "variantes": [
-        { "id": 2901, "cor": "Azul Marinho", "corHex": "#000080", "tamanho": "48", "stock": 2, "sku": "TRN-AZ-48" },
-        { "id": 2902, "cor": "Preto", "corHex": "#1A1A1A", "tamanho": "50", "stock": 1, "sku": "TRN-PT-50" }
+       { "id": 2901, "cor": "Castanho", "corHex": "#6B4423", "tamanho": "48", "stock": 2, "sku": "TSC-CA-48" },
+        { "id": 2902, "cor": "Castanho", "corHex": "#6B4423", "tamanho": "50", "stock": 1, "sku": "TSC-CA-50" }
       ]
     }
   ]
