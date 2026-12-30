@@ -7,7 +7,7 @@ window.CONFIG = {
 tiktok: "https://www.tiktok.com/@lotus.boutique.ao", // (ajusta o link real)
   email: "lotusboutique@gmail.com",
   instagram: "https://www.instagram.com/lotus.boutique.ao/",
-  morada: "Icolo e Bengo, Calumbo, Zango 3, Primeira paragem",
+  morada: "Angola, Zango 3",
   horario: "Segunda a Sábado, das 9h às 18h",
   horaAbertura: 9,
   horaFecho: 18
