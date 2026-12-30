@@ -633,7 +633,7 @@
 }
 
 
-/* Overlay de vídeo no cartão */
+/* Overlay de vídeo no cartão (fundo escuro, ícone branco) */
 .card-img-link {
   display: block;
   width: 100%;
@@ -647,6 +647,7 @@
   inset: 0;
   display: grid;
   place-items: center;
+  background: rgba(26, 26, 46, 0.55);
   opacity: 0;
   transition: opacity 0.3s ease;
   z-index: 3;
@@ -657,43 +658,44 @@
   width: 48px;
   height: 48px;
   color: #fff;
-  filter: drop-shadow(0 4px 14px rgba(0,0,0,0.35));
+  filter: drop-shadow(0 4px 14px rgba(0,0,0,0.45));
   transition: transform 0.3s ease;
 }
 
-.card-img:hover .card-video-overlay {
-  opacity: 1;
-}
-
-.card-img:hover .card-video-overlay .icon {
+.card-video-overlay:hover .icon {
   transform: scale(1.1);
 }
 
-/* Escurecer a imagem no hover quando tem vídeo */
-.card-img.has-video:hover::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: rgba(26, 26, 46, 0.55);
-  z-index: 2;
-  transition: opacity 0.3s;
+.card-img.has-video:hover .card-video-overlay {
+  opacity: 1;
 }
 
-/* No telemóvel: mostrar o ícone sempre no canto inferior direito */
+/* No telemóvel: ícone sempre visível no canto inferior direito, sem escurecer a imagem */
 @media (max-width: 760px) {
   .card-video-overlay {
+    background: transparent;
     opacity: 1;
     place-items: end end;
     padding: 0.6rem;
+    pointer-events: none;
   }
+  
   .card-video-overlay .icon {
     width: 34px;
     height: 34px;
-    background: rgba(255, 255, 255, 0.9);
+    background: rgba(26, 26, 46, 0.65);
     padding: 6px;
     border-radius: 50%;
+    pointer-events: auto;
   }
-  .card-img.has-video:hover::after {
-    display: none;
+  
+  .card-img.has-video:hover .card-video-overlay {
+    background: transparent;
   }
+}
+
+/* Remover o fundo gradiente antigo do overlay */
+.card-video-insta,
+.card-video-fb {
+  background: transparent;
 }
