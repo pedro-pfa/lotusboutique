@@ -19,6 +19,7 @@ document.addEventListener("DOMContentLoaded", () => {
     return `Olá! Tenho interesse no produto: ${p.nome} (${preco(p.preco)}).\nOpções: ${cores} | ${tamanhos}\nAinda está disponível?`;
   };
 
+
 function cardHTML(p) {
   const url = `produto-detalhe.html?id=${p.id}`;
   
@@ -62,6 +63,9 @@ function cardHTML(p) {
     </div>
   </article>`;
 }
+
+
+
   // 2. Slide da Home (Hero)
   const heroSlide = document.getElementById("hero-slide");
   if (heroSlide) {
