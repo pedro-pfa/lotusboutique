@@ -1,4 +1,4 @@
-2/* Lótus Boutique: componentes */
+/* Lótus Boutique: componentes */
 .chips-wrap{display:grid;gap:.9rem;margin:1.5rem 0 2rem}
 .chips-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
 .chips-label{font-weight:600;font-size:.85rem;color:var(--ink2);min-width:84px}
@@ -410,7 +410,7 @@
   font-size: 0.6rem;
 }
 
-/* Botões de ação no cartão (Encomendar + Vídeo) */
+/* Botões de ação no cartão */
 .card-actions {
   display: flex;
   align-items: center;
