@@ -19,48 +19,49 @@ document.addEventListener("DOMContentLoaded", () => {
     return `Olá! Tenho interesse no produto: ${p.nome} (${preco(p.preco)}).\nOpções: ${cores} | ${tamanhos}\nAinda está disponível?`;
   };
 
-  function cardHTML(p) {
-    const url = `produto-detalhe.html?id=${p.id}`;
+function cardHTML(p) {
+  const url = `produto-detalhe.html?id=${p.id}`;
+  
+  let badgeCondicao = "";
+  if (p.condicao === "Novo") {
+    badgeCondicao = `<span class="badge-condicao badge-novo">Novo</span>`;
+  } else if (p.condicao === "Fardo") {
+    badgeCondicao = `<span class="badge-condicao badge-fardo">Fardo</span>`;
+  }
+  
+  // Bloco de vídeo (overlay + ícone Instagram/Facebook) dentro da imagem
+  let videoOverlay = "";
+  if (p.video) {
+    const isInsta = p.video.includes("instagram.com");
+    const isFb = p.video.includes("facebook.com");
+    const icone = isInsta ? ICON.instagram : (isFb ? ICON.facebook : "");
+    const classe = isInsta ? "card-video-overlay card-video-insta" : "card-video-overlay card-video-fb";
     
-    // Selo de condição (Novo / Fardo)
-    let badgeCondicao = "";
-    if (p.condicao === "Novo") {
-      badgeCondicao = `<span class="badge-condicao badge-novo">Novo</span>`;
-    } else if (p.condicao === "Fardo") {
-      badgeCondicao = `<span class="badge-condicao badge-fardo">Fardo</span>`;
-    }
-    
-    // Ícone de vídeo (Instagram ou Facebook) no cartão
-    let videoIcon = "";
-    if (p.video) {
-      const isInsta = p.video.includes("instagram.com");
-      const isFb = p.video.includes("facebook.com");
-      if (isInsta) {
-        videoIcon = `<a class="card-video-btn card-video-insta" href="${p.video}" target="_blank" rel="noopener" aria-label="Ver vídeo no Instagram" title="Ver no Instagram">${ICON.instagram}</a>`;
-      } else if (isFb) {
-        videoIcon = `<a class="card-video-btn card-video-fb" href="${p.video}" target="_blank" rel="noopener" aria-label="Ver vídeo no Facebook" title="Ver no Facebook">${ICON.facebook}</a>`;
-      }
-    }
-
-    return `<article class="card">
-      <a class="card-img" href="${url}" aria-label="Ver detalhes de ${p.nome}">
-        ${badgeCondicao}
-        <img src="${p.imagens[0]}" alt="${p.nome}" data-nome="${p.nome}" loading="lazy">
-      </a>
-      <div class="card-body">
-        <p class="card-cat">${p.categoria}, ${p.genero}</p>
-        <h3><a href="${url}">${p.nome}</a></h3>
-        <p class="price">${preco(p.preco)}</p>
-        <div class="card-actions">
-          <a class="btn btn-wa btn-sm" href="${waLink(msgBase(p))}" target="_blank" rel="noopener" aria-label="Encomendar ${p.nome} pelo WhatsApp">
-            ${ICON.whatsapp} Encomendar
-          </a>
-          ${videoIcon}
-        </div>
-      </div>
-    </article>`;
+    videoOverlay = `
+      <span class="${classe}" aria-hidden="true">
+        ${icone}
+      </span>
+    `;
   }
 
+  return `<article class="card">
+    <a class="card-img ${p.video ? 'has-video' : ''}" href="${url}" aria-label="Ver detalhes de ${p.nome}">
+      ${badgeCondicao}
+      <img src="${p.imagens[0]}" alt="${p.nome}" data-nome="${p.nome}" loading="lazy">
+      ${videoOverlay}
+    </a>
+    <div class="card-body">
+      <p class="card-cat">${p.categoria}, ${p.genero}</p>
+      <h3><a href="${url}">${p.nome}</a></h3>
+      <p class="price">${preco(p.preco)}</p>
+      <div class="card-actions">
+        <a class="btn btn-wa btn-sm" href="${waLink(msgBase(p))}" target="_blank" rel="noopener" aria-label="Encomendar ${p.nome} pelo WhatsApp">
+          ${ICON.whatsapp} Encomendar
+        </a>
+      </div>
+    </div>
+  </article>`;
+}
   // 2. Slide da Home (Hero)
   const heroSlide = document.getElementById("hero-slide");
   if (heroSlide) {
